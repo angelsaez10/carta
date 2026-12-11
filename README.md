@@ -1,0 +1,2 @@
+# Marri Restaurante
+Web estática bilingüe. Subir index.html, style.css y script.js a la raíz del repositorio. En Settings > Pages, elegir Deploy from a branch, main y / (root). Las fotos se cargan desde la web original; conviene alojar copias autorizadas en el repositorio. El botón de reservas dirige a la página oficial existente porque el enlace directo encontrado identifica otro restaurante (restaurante-el-chiringuito) y no se ha podido validar. Confirmar con CoverManager antes de integrar un motor directo. No se han inventado carta, precios ni datos de contacto.
